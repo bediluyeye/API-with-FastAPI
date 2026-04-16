@@ -1,0 +1,5 @@
+env/
+*.bat
+test_scraper.py
+*.sh
+EXAMPLES_JOBS_SCRAPER.py
